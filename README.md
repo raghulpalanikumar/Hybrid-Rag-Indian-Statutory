@@ -278,12 +278,4 @@ Contributions that extend statutory coverage (e.g., mapping IPC provisions to th
 
 ---
 
-## Authors, Declarations, and Acknowledgements
 
-**Authors:** Devisurya V¹, Raghul P¹, Sabarisri S¹, Mithun P M¹  
-¹ Department of Information Technology, Kongu Engineering College, Perundurai, Erode-638 060, Tamil Nadu, India  
-**Corresponding Author:** Devisurya V (`swathisurya11@gmail.com`)
-
-- **Funding:** The authors received no external funding for this work.
-- **Competing Interests:** The authors declare no competing interests.
-- **Acknowledgements:** The authors thank the Department of Information Technology, Kongu Engineering College, Perundurai, Tamil Nadu, India, for providing the research environment, and acknowledge the open-source communities behind BGE-M3, BERTopic, Sentence-Transformers, LangChain, NetworkX, Optuna, Groq, and Gradio.
